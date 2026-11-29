@@ -776,20 +776,20 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 146305,
+      "rule_count": 146363,
       "rule_types": {
         "DOMAIN": 1147,
-        "DOMAIN-SUFFIX": 145158
+        "DOMAIN-SUFFIX": 145216
       },
       "service": "mirror_reject_domains",
-      "sha256": "5fc7f16b08422bdd5068084f27a051750e3872ae53add4a0c65e786b2ea683ba",
+      "sha256": "dd0e4a15e87e6500ff471e3689454b21b669d7717cfe99f8ef914f66c9a57695",
       "source_ids": [
         "upstream_reject_domains"
       ],
       "source_urls": [
         "https://ruleset.skk.moe/List/domainset/reject.conf"
       ],
-      "updated_at": "2026-11-29 15:19:58 +08:00"
+      "updated_at": "2026-11-30 04:28:01 +08:00"
     },
     "rules/services/Apple.list": {
       "evidence": [
@@ -1492,7 +1492,7 @@
     "upstream_reject_domains": {
       "format": "domainset",
       "license_url": "https://github.com/SukkaW/Surge/blob/master/LICENSE",
-      "raw_sha256": "3311a182648e0da389805ccdac79f4b05cdc98ea7f794c675d6d594d76c1cf3f",
+      "raw_sha256": "1f1f96cc4c4468312877caddf1c5d26d380c3402272827600948f8786669902f",
       "repository": "SukkaW/Surge",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
