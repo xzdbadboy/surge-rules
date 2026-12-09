@@ -57,7 +57,7 @@ rules/custom/
 
 参考 [完整模板](examples/Rule.template.conf)，仅替换自己的 `[Rule]` 段，保留节点和策略组等其他配置。公开模板不包含个人服务器 IP 和真实 tailnet 后缀。
 
-所有活跃列表均为 **Surge RULE-SET** 格式，China 和广告 Domainset 也已转换：
+所有活跃列表均可用 **Surge RULE-SET** 引用。China 上游已提供此格式，广告 Domainset 在同步时转换。
 
 ```ini
 RULE-SET,https://raw.githubusercontent.com/xzdbadboy/surge-rules/main/rules/custom/trackers/PrivateTracker.list,PrivateTracker

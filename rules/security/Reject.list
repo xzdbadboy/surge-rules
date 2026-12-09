@@ -1,13 +1,13 @@
 # 名称：Reject
-# 更新时间：2026-11-03 10:00:19 +08:00
+# 更新时间：2026-12-09 08:49:04 +08:00
 # 上游：https://ruleset.skk.moe/List/non_ip/reject.conf
-# 内容校验：sha256:d91e07b5b94a23df278f761ea2badfd8c9b4ce509c9811b971256edb68235268
+# 内容校验：sha256:2462ccf3891297aa344256cdbe1ce7daa1856c109e0c6913a70de2d28b4ad262
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
 # 证据：https://ruleset.skk.moe/List/non_ip/reject.conf
 
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,api-js.mixpanel.com
 DOMAIN,api.iterable.com
@@ -72,7 +72,6 @@ DOMAIN,resolver.mi.xiaomi.com
 DOMAIN,resolver.msg.xiaomi.net
 DOMAIN,serveraddr.service.kugou.com
 DOMAIN,stun.smartgslb.com
-DOMAIN,tp2p.kg.qq.com
 DOMAIN,ttnet-dig.feishu.cn
 DOMAIN,ttnet-dig.larksuite.com
 DOMAIN,ttnet-doh.feishu.cn
@@ -81,7 +80,6 @@ DOMAIN,udns.weixin.qq.com
 DOMAIN-SUFFIX,adincube.com
 DOMAIN-SUFFIX,adtech.redventures.io
 DOMAIN-SUFFIX,advertising.com
-DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,api.bz
 DOMAIN-SUFFIX,august.tw
 DOMAIN-SUFFIX,bgp.co
@@ -149,7 +147,6 @@ DOMAIN-SUFFIX,notifysrv.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,openx.net
 DOMAIN-SUFFIX,optmd.com
-DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,pgi.com
 DOMAIN-SUFFIX,proxy-review.com
 DOMAIN-SUFFIX,proxyway.com
@@ -267,6 +264,12 @@ DOMAIN-KEYWORD,httpdns.gslb.yy.com
 DOMAIN-KEYWORD,insights-collector.
 DOMAIN-KEYWORD,iqmetrics.
 DOMAIN-KEYWORD,jshosting
+DOMAIN-KEYWORD,load.gtm.
+DOMAIN-KEYWORD,load.sgtm.
+DOMAIN-KEYWORD,load.ss.
+DOMAIN-KEYWORD,load.ssgtm.
+DOMAIN-KEYWORD,load.sst.
+DOMAIN-KEYWORD,load.stape.
 DOMAIN-KEYWORD,load.tracking.
 DOMAIN-KEYWORD,marketing.net
 DOMAIN-KEYWORD,mighbest
@@ -291,6 +294,7 @@ DOMAIN-KEYWORD,somniture.
 DOMAIN-KEYWORD,srepdata.
 DOMAIN-KEYWORD,sunnimiq
 DOMAIN-KEYWORD,telemetry.officeapps.live.com
+DOMAIN-KEYWORD,thegreatesthits.
 DOMAIN-KEYWORD,thetollroads-
 DOMAIN-KEYWORD,this_rule_set_is_made_by_sukkaw
 DOMAIN-KEYWORD,tlauncher

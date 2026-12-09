@@ -41,7 +41,7 @@ MetaCubeX：
 
 扩展核查日期同为 2026-11-02。源 URL、格式、许可链接、输出和实际字节摘要以配置及生成清单为准。
 
-- Rabbit-Spec：Apple、Microsoft、Telegram / TelegramASN、Game、YouTube、Netflix、Disney、BiliBili、ChinaMedia、GlobalMedia、Spotify、Google、Proxy、China、ChinaCIDR。文件头本次标记为 2026.11.02；China 原为 Domainset，转换为 RULE-SET，Telegram 两份同策略源合并。
+- Rabbit-Spec：Apple、Microsoft、Telegram / TelegramASN、Game、YouTube、Netflix、Disney、BiliBili、ChinaMedia、GlobalMedia、Spotify、Google、Proxy、China、ChinaCIDR。文件头本次标记为 2026.11.02；China 上游现直接提供 Surge RULE-SET（原为 Domainset，曾按其转换），Telegram 两份同策略源合并。
 - Sukka：`ruleset.skk.moe/List/domainset/reject.conf` 与 `List/non_ip/reject.conf`，实际抓取并按其格式处理；大型域名集约 14.6 万条。
 - blackmatrix7：WeChat、Oracle、GitHub 标准服务列表；GoogleVoice 列表目前实际仅含 Lens 主机，故对它额外限域，固定官方 `voice.google.com` 入口并排除 Lens。部分稳定列表更新日期较早，不据此推断全仓库停更。
 - [mrbruce516/apns-fix](https://github.com/mrbruce516/apns-fix)：保留 APNs 指定子网，不扩展成 Apple 全网段。

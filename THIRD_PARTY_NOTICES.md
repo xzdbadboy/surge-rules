@@ -26,7 +26,7 @@
 - 项目：https://github.com/Rabbit-Spec/Surge
 - 使用范围：`Rules/AIGC.list` 中已审查的 AI 域名，以及配置中列出的 Apple、Microsoft、Google、Telegram、游戏、流媒体、国内域名和 CIDR、通用代理等服务文件。
 - 署名：深巷有喵 / Rabbit-Spec。该集合标注为上游同步规则，原始贡献归属还应参考其上游说明。
-- 处理方式：AI 仅提取服务专属域名和经配置确认的主机；其他服务采用镜像模式，保留其现有 IP / ASN、关键词和共享基础设施匹配范围。China 从 Domainset 转换为 Surge RULE-SET，Telegram 两份同策略源合并。
+- 处理方式：AI 仅提取服务专属域名和经配置确认的主机；其他服务采用镜像模式，保留其现有 IP / ASN、关键词和共享基础设施匹配范围。China 上游现直接提供 Surge RULE-SET（早期版本为 Domainset，曾按其转换），Telegram 两份同策略源合并。
 - 本次核查未发现仓库根目录许可证；不将该部分标为 MIT / GPL，也不把保留链接等同于授予其他权利。
 
 ## blackmatrix7/ios_rule_script

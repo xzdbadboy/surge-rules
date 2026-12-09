@@ -8,7 +8,7 @@
 - `rules/services/`：21 类服务，保留给定上游的服务范围。
 - `rules/security/`：Sukka 两份拦截规则。
 - Telegram 将域名 / ASN 与 CIDR 两份同策略上游合为一个文件。
-- China 和广告 Domainset 转成标准 Surge RULE-SET。新文件不能再按 DOMAIN-SET 引用。
+- China 和广告列表统一使用 Surge RULE-SET。China 上游后来也切换到了这个格式，广告域名集仍在同步时从 Domainset 转换。
 - Spotify 改跟随 Rabbit-Spec 的有效原版源，不再停留在用户 fork 的旧快照。
 - GitHub 独立列出；Copilot 专属端点优先于它，普通 GitHub API 使用节点选择。
 
