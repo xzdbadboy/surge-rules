@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-09 08:49:04 +08:00
+# 更新时间：2026-12-10 17:09:34 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:d0ea0eea93c7511c41a9b77e8b0023fc8cebfc2dcb5f12fabb5187ec81e11934
+# 内容校验：sha256:5c46cc1af60ff2ff73a237fa74babdd98bc59deeddd26385a1e68a9dc847604e
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -52,8 +52,8 @@ DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
 DOMAIN,nbbb1bb7.pmhcjk.com
-DOMAIN,ntp-c.colorado.edu
 DOMAIN,ntp.time.nl
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN,ntp1.ntp-servers.net
 DOMAIN,ntp1.time.nl
@@ -91,13 +91,15 @@ DOMAIN,rsshub.rssforever.com
 DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
+DOMAIN,stdtime.gov.hk
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,supercell.helpshift.com
+DOMAIN,time.chu.nrc.ca
+DOMAIN,time.hko.hk
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,ubisoft.siteintercept.qualtrics.com
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,widgets.stripst.com
 DOMAIN,wrds-www.wharton.upenn.edu
@@ -17177,7 +17179,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -19393,6 +19394,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -22606,7 +22609,6 @@ DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru
