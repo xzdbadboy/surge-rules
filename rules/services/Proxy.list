@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-10 17:09:34 +08:00
+# 更新时间：2026-12-13 06:04:00 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:5c46cc1af60ff2ff73a237fa74babdd98bc59deeddd26385a1e68a9dc847604e
+# 内容校验：sha256:afc15c09112a5601f6c2cebd3df968d7c1d9bb32e44629c68d78fb330da2695d
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -4840,6 +4840,7 @@ DOMAIN-SUFFIX,buycheapbeatsbydreshop.com
 DOMAIN-SUFFIX,buycheapbeatsdreuk.com
 DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net

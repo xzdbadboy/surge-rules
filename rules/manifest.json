@@ -776,20 +776,20 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 148714,
+      "rule_count": 148750,
       "rule_types": {
         "DOMAIN": 1146,
-        "DOMAIN-SUFFIX": 147568
+        "DOMAIN-SUFFIX": 147604
       },
       "service": "mirror_reject_domains",
-      "sha256": "3f695d6ebedcfe28e31ec71dc41eb9e28b57c1bca2a6d0f8b74fb40888a5d710",
+      "sha256": "6dcfe348ed475707682b9c491cd0af04ca1b86b8949592f133f0601a8c42ddc5",
       "source_ids": [
         "upstream_reject_domains"
       ],
       "source_urls": [
         "https://ruleset.skk.moe/List/domainset/reject.conf"
       ],
-      "updated_at": "2026-12-12 13:50:37 +08:00"
+      "updated_at": "2026-12-13 06:04:00 +08:00"
     },
     "rules/services/Apple.list": {
       "evidence": [
@@ -862,21 +862,21 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 108587,
+      "rule_count": 108536,
       "rule_types": {
         "DOMAIN": 409,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 108177
+        "DOMAIN-SUFFIX": 108126
       },
       "service": "mirror_china",
-      "sha256": "dc6a09401b07300f50cbff769c95184ce2517cb4412ee2cc23138efb77c68c01",
+      "sha256": "ef3be9ea49327232fd1543e78e27178348cfa281c3893f6c00a3e0b5eaa262b8",
       "source_ids": [
         "upstream_china"
       ],
       "source_urls": [
         "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list"
       ],
-      "updated_at": "2026-12-12 13:50:37 +08:00"
+      "updated_at": "2026-12-13 06:04:00 +08:00"
     },
     "rules/services/ChinaCIDR.list": {
       "evidence": [
@@ -884,20 +884,20 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 5448,
+      "rule_count": 5455,
       "rule_types": {
-        "IP-CIDR": 4161,
-        "IP-CIDR6": 1287
+        "IP-CIDR": 4163,
+        "IP-CIDR6": 1292
       },
       "service": "mirror_chinacidr",
-      "sha256": "e2b2e27cd9f3b9179c249493c01dcf71fd5657257be638553efcb2b1f9adbd5f",
+      "sha256": "6d8bdffa4685f6ed24e86fab10a997f9cf5cc8c0035117b88fbe7c31f97fa63b",
       "source_ids": [
         "upstream_chinacidr"
       ],
       "source_urls": [
         "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list"
       ],
-      "updated_at": "2026-12-12 13:50:37 +08:00"
+      "updated_at": "2026-12-13 06:04:00 +08:00"
     },
     "rules/services/ChinaMedia.list": {
       "evidence": [
@@ -1120,23 +1120,23 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 26650,
+      "rule_count": 26651,
       "rule_types": {
         "DOMAIN": 100,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 26535,
+        "DOMAIN-SUFFIX": 26536,
         "IP-CIDR": 9,
         "IP-CIDR6": 5
       },
       "service": "mirror_proxy",
-      "sha256": "046900b49791838a809163852c1bcb51cd2dae468d6d449128c4ad8d6d8106e4",
+      "sha256": "7bd230b18e0f1ed9e2eac96b056896e05f43cc9669710339fe9b67dd4cf90c9d",
       "source_ids": [
         "upstream_proxy"
       ],
       "source_urls": [
         "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list"
       ],
-      "updated_at": "2026-12-10 17:09:34 +08:00"
+      "updated_at": "2026-12-13 06:04:00 +08:00"
     },
     "rules/services/Spotify.list": {
       "evidence": [
@@ -1294,7 +1294,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/google-gemini.list",
-      "raw_sha256": "1026b66232b74937770793fb1f6b8079740334dde473b9c3d31af15fc020921c",
+      "raw_sha256": "ecc6be2c78662fbd789d8c1bd0847db549dd011b7f30985e68702c0fd4c825dc",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list"
     },
@@ -1333,7 +1333,7 @@
     "rabbit_ai": {
       "format": "surge",
       "path": "Rules/AIGC.list",
-      "raw_sha256": "41db16c25c1f9f2ef3ac51614550f2dec4a8edb924b07d26dc74ca6c702fbd8e",
+      "raw_sha256": "bf3869e2e4a38e05e895cc774ef6d64d2036c57c44b291df3dba030a6df52f92",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/AIGC.list"
     },
@@ -1355,49 +1355,49 @@
     "upstream_apple": {
       "format": "surge",
       "path": "Rules/Apple.list",
-      "raw_sha256": "4bcd47c7176968deb2c3a5d5d1f21de16fb2401a0c5906f7a40c21cb7ffb8fbe",
+      "raw_sha256": "3056cdb3846989e4622c599ce24a1ed83ef39c02f0bb2625b3d0fd27108e4e62",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Apple.list"
     },
     "upstream_bilibili": {
       "format": "surge",
       "path": "Rules/BiliBili.list",
-      "raw_sha256": "9a5cf9c9d294be81d4cb3af9acfd8986d8baef190e011ae5fa03ab723b364373",
+      "raw_sha256": "c2bf8650b742d1e48bc90c5357f2ef7247173a79923530bfcc0fe7ee65e02c72",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/BiliBili.list"
     },
     "upstream_china": {
       "format": "surge",
       "path": "Rules/China.list",
-      "raw_sha256": "d7c9c1a3186f3432c2d19cbb21473e5b7263e297d22a59f9377f855f015ecedd",
+      "raw_sha256": "ef48918ed9f9f7c84f6a40a3c697aa8331ddb98108241aa853470037251b0373",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list"
     },
     "upstream_chinacidr": {
       "format": "surge",
       "path": "Rules/ChinaCIDR.list",
-      "raw_sha256": "19f7ca969b9d56af0ea83eec1734f4e031d01475edd931df15af68eb0d5ff73e",
+      "raw_sha256": "6cabba858d26dbaca847b1dbbbda132ffbab209d15d55cae67545062549522d0",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list"
     },
     "upstream_chinamedia": {
       "format": "surge",
       "path": "Rules/ChinaMedia.list",
-      "raw_sha256": "a7c1912abbdb395bba4b98a8857ea6b3d27403c56377ed5fd52bc6f9592c2156",
+      "raw_sha256": "48d1fe727680fc68924e4f0ef6b2f32b83c09d2cb94ca1ef6321fcfae7b92a27",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaMedia.list"
     },
     "upstream_disney": {
       "format": "surge",
       "path": "Rules/Disney.list",
-      "raw_sha256": "233f3aa7d409893f842977dae52386913c06514e275f63a160c8d4017787de7f",
+      "raw_sha256": "07076983afc7b672d7baacd977343d0aabf6efefca084cecb7305ca754f6e651",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Disney.list"
     },
     "upstream_game": {
       "format": "surge",
       "path": "Rules/Game.list",
-      "raw_sha256": "466ea6174a381a6405545f76e69a52e19ecd16dedb5b625d4b9ecf6f52adee93",
+      "raw_sha256": "1c917710b8f8592e4a7abc4b285198a197dc77363eb3a14743d8da249475f71f",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Game.list"
     },
@@ -1412,14 +1412,14 @@
     "upstream_globalmedia": {
       "format": "surge",
       "path": "Rules/GlobalMedia.list",
-      "raw_sha256": "bddcf977f37af649de859dbb8f81d2a98db0b96f7cfed8f3d129d962495340ca",
+      "raw_sha256": "89a8828cd73e2b22342d81a1feda8c1910c8d3ca97a4b039cbef76a88a2424bd",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/GlobalMedia.list"
     },
     "upstream_google": {
       "format": "surge",
       "path": "Rules/Google.list",
-      "raw_sha256": "fe19ca781179f82abf88ead9a77eb950412598012e2e4a50ea7b072f82524cc3",
+      "raw_sha256": "c2a1966d42dc5e7b53878b77388d03518bb037ea9bf62cab3ac6a0a56f050571",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Google.list"
     },
@@ -1434,14 +1434,14 @@
     "upstream_microsoft": {
       "format": "surge",
       "path": "Rules/Microsoft.list",
-      "raw_sha256": "aa19f5620a5c175701e4db6a7ce0c2b6e3a4d6c5a20df310120c2304942b432d",
+      "raw_sha256": "ad512f3a4883fc08856fa4d43e54822b3e5cee2f4f533fb7219aeea7238be583",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Microsoft.list"
     },
     "upstream_netflix": {
       "format": "surge",
       "path": "Rules/Netflix.list",
-      "raw_sha256": "addc86e61db54e97ec85b7acc2e29ab00b1ecac7879974503683963e8b65f273",
+      "raw_sha256": "471835d55ca135c2751bc751dd787524794b5f25fa4fdbd100c08c1387a1af2f",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Netflix.list"
     },
@@ -1456,14 +1456,14 @@
     "upstream_proxy": {
       "format": "surge",
       "path": "Rules/Proxy.list",
-      "raw_sha256": "b14593a5d41b5b754b42566de2d13e6fd3a3e5278c30dffd4e1e8524a3d0fb89",
+      "raw_sha256": "19cd5d5b614396073e951cfc4a6855e5b6769a2fe31263f175545d4d079350ef",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list"
     },
     "upstream_reject_domains": {
       "format": "domainset",
       "license_url": "https://github.com/SukkaW/Surge/blob/master/LICENSE",
-      "raw_sha256": "68977d8a98658bf7223bec43dfde4568802bbd922171dc766ace64cba291e86a",
+      "raw_sha256": "9b103a612f6fa079015e848fcd890a6007f9698716eaf25a69cb9e24432fe7cd",
       "repository": "SukkaW/Surge",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
@@ -1477,7 +1477,7 @@
     "upstream_spotify": {
       "format": "surge",
       "path": "Rules/Spotify.list",
-      "raw_sha256": "59e8e85a6cf304a1b3c0de347623742a07b516630f8c7d5df12a00e45fc5a76d",
+      "raw_sha256": "d54657adfc883d6fd15e75af666ef4d1b5e568d8ebd95535de36662b50c5fa84",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Spotify.list"
     },
@@ -1491,14 +1491,14 @@
     "upstream_telegram": {
       "format": "surge",
       "path": "Rules/Telegram.list",
-      "raw_sha256": "1a2e0c77f0d8eb18277dbb0fa1d03f3e2a51617f8f7da92495d09114a753e9ee",
+      "raw_sha256": "0c2ac4c0749d5877e8e3fee1f867910d48d1622e661d3a79cba215d79e97c0a2",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Telegram.list"
     },
     "upstream_telegram_asn": {
       "format": "surge",
       "path": "Rules/TelegramASN.list",
-      "raw_sha256": "2bfb03d044d33c0a33c34c6be77be7bb6e9ac2418aa11f5d6b9e3c96dccdb6a1",
+      "raw_sha256": "220a2b12a92d599763a7f8a6d6853425c71ca8a6bcd061baf864f0d428216d01",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TelegramASN.list"
     },
@@ -1513,7 +1513,7 @@
     "upstream_youtube": {
       "format": "surge",
       "path": "Rules/YouTube.list",
-      "raw_sha256": "f42773bc9a7fbf431b988bcc24eafa7ce021f121dbb1cec36fc3c969e33c73bb",
+      "raw_sha256": "25c233482657062b8c9ada2617419157807bbf1a4267115129b5ef64379a853f",
       "repository": "Rabbit-Spec/Surge",
       "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/YouTube.list"
     }
