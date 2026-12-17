@@ -1,13 +1,12 @@
 # 名称：Reject
-# 更新时间：2026-12-09 08:49:04 +08:00
+# 更新时间：2026-12-18 06:00:09 +08:00
 # 上游：https://ruleset.skk.moe/List/non_ip/reject.conf
-# 内容校验：sha256:2462ccf3891297aa344256cdbe1ce7daa1856c109e0c6913a70de2d28b4ad262
+# 内容校验：sha256:bcb8278895c85bf8fc95dfe5d700394b89112044d9becfa7a36c996a4b3269fc
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
 # 证据：https://ruleset.skk.moe/List/non_ip/reject.conf
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,api-js.mixpanel.com
 DOMAIN,api.iterable.com

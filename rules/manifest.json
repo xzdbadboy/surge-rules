@@ -750,9 +750,9 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 378,
+      "rule_count": 377,
       "rule_types": {
-        "DOMAIN": 70,
+        "DOMAIN": 69,
         "DOMAIN-KEYWORD": 151,
         "DOMAIN-SUFFIX": 88,
         "DOMAIN-WILDCARD": 15,
@@ -761,14 +761,14 @@
         "URL-REGEX": 3
       },
       "service": "mirror_reject_non_ip",
-      "sha256": "0e99245bb3d83978f14bb19d6e05be8b073a447652cfcb77fee5816883955b25",
+      "sha256": "aed9c9c8c57eb45b3deb5b081dffde0933fff93517a7737f98a2cdc4a4b85b3c",
       "source_ids": [
         "upstream_reject_non_ip"
       ],
       "source_urls": [
         "https://ruleset.skk.moe/List/non_ip/reject.conf"
       ],
-      "updated_at": "2026-12-09 08:49:04 +08:00"
+      "updated_at": "2026-12-18 06:00:09 +08:00"
     },
     "rules/security/RejectDomain.list": {
       "evidence": [
@@ -776,20 +776,20 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 151584,
+      "rule_count": 151744,
       "rule_types": {
-        "DOMAIN": 1145,
-        "DOMAIN-SUFFIX": 150439
+        "DOMAIN": 1144,
+        "DOMAIN-SUFFIX": 150600
       },
       "service": "mirror_reject_domains",
-      "sha256": "7fc461e8080399114a08894fc35c386a1f7d66a2062241764606d1d55ea1950e",
+      "sha256": "2e650662beeaed44d10e79022e6cc23977fdd4e307710bbd22a08a4b1cd9583a",
       "source_ids": [
         "upstream_reject_domains"
       ],
       "source_urls": [
         "https://ruleset.skk.moe/List/domainset/reject.conf"
       ],
-      "updated_at": "2026-12-17 20:56:34 +08:00"
+      "updated_at": "2026-12-18 06:00:09 +08:00"
     },
     "rules/services/Apple.list": {
       "evidence": [
@@ -1463,14 +1463,14 @@
     "upstream_reject_domains": {
       "format": "domainset",
       "license_url": "https://github.com/SukkaW/Surge/blob/master/LICENSE",
-      "raw_sha256": "8ac58a583980e33fe9ebdafe408bfc08504e8bfd734007692202d6f6b2c183a6",
+      "raw_sha256": "795f6a5fd7111857709a276c00d8cb98b6f5669cb7966a8554d8f7d0829c35a0",
       "repository": "SukkaW/Surge",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "upstream_reject_non_ip": {
       "format": "surge",
       "license_url": "https://github.com/SukkaW/Surge/blob/master/LICENSE",
-      "raw_sha256": "8db07ba36be0826fdde4a829f5910b9a6381265e2dec0bfdadb35fc6fba0754e",
+      "raw_sha256": "e35d7d685c4bdf41d92fbe798fa5c61b4658b69438dc69f689c716b94951c1b5",
       "repository": "SukkaW/Surge",
       "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
     },
