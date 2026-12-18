@@ -1,14 +1,13 @@
 # 名称：Telegram
-# 更新时间：2026-12-09 08:49:04 +08:00
+# 更新时间：2026-12-18 13:14:40 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Telegram.list
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TelegramASN.list
-# 内容校验：sha256:b9fd640d71fcc9a0dd3cc135dcd85f4d115ed6d817f3d791be8e7472dbe065c8
+# 内容校验：sha256:1733e92c0265c92dcd5a6b6c0d110d539241d66681dbc40041324ff23498bb3d
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
 # 证据：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Telegram.list
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,legra.ph
@@ -32,8 +31,7 @@ IP-CIDR,91.108.56.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve
 IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
-IP-CIDR6,2001:b28:f23c::/48,no-resolve
-IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
 IP-ASN,211157,no-resolve
