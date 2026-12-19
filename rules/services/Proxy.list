@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-18 13:14:40 +08:00
+# 更新时间：2026-12-19 13:04:02 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:1ab3ff1c858f3dc3362e4a6409f88fcff7cbcd44cc5702a7ed13c7fc927c279d
+# 内容校验：sha256:00ed6ab6e7e4cefb9d4cea2fd1902366636ca5858f5a003ffdf6168ac22d2855
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -13110,6 +13110,7 @@ DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com
