@@ -1,7 +1,7 @@
 # 名称：China
-# 更新时间：2026-12-19 13:04:02 +08:00
+# 更新时间：2026-12-20 12:54:20 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list
-# 内容校验：sha256:63abd260a942fd380a284a18907b415d2466ca3acb08ff8bf4813729bf34a5f0
+# 内容校验：sha256:fddbcce6f96daed64a82b5a51bade8910418a6ca6dfba47dfa39931a0fc60654
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -33063,6 +33063,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
