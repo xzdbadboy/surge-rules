@@ -1,7 +1,7 @@
 # 名称：Game
-# 更新时间：2026-12-16 13:54:37 +08:00
+# 更新时间：2026-12-21 13:30:51 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Game.list
-# 内容校验：sha256:25a6c856200ca22efe1488d77005b7753b524853c4285c97a139037577f997c6
+# 内容校验：sha256:e80e00e765b1a802997ac5f682ebedbf674e22be6ac52d42a3a617785a0b975d
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -57,6 +57,7 @@ DOMAIN-SUFFIX,minecraftservices.com
 DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,msgamestudios.com
+DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,newsupermariobrosu.com
 DOMAIN-SUFFIX,nintendo-europe-sales.com
 DOMAIN-SUFFIX,nintendo-europe.com
@@ -107,6 +108,7 @@ DOMAIN-SUFFIX,pokedex3d.com
 DOMAIN-SUFFIX,pokemon-moon.com
 DOMAIN-SUFFIX,pokemon-sun.com
 DOMAIN-SUFFIX,pokemon-sunmoon.com
+DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,pokemon.com
 DOMAIN-SUFFIX,pokemonbank.com
 DOMAIN-SUFFIX,pokemonblackwhite.com
