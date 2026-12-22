@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-21 13:30:51 +08:00
+# 更新时间：2026-12-22 21:55:30 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:426a44d0fb5c3ef32465e17e8e5eb9b971742680e16accba4395ccd362881d41
+# 内容校验：sha256:3b2ca9b88b397f8fdd60e821d3b5042a4a8515bb4984bbbf731628d72789ecd6
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -24309,6 +24309,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca
