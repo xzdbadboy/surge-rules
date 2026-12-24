@@ -1,11 +1,12 @@
 # 名称：WebsiteProxy
-# 更新时间：2026-12-10 17:09:18 +08:00
+# 更新时间：2026-12-24 09:47:45 +08:00
 # 上游：本仓库手工维护，无外部同步源
 # 维护位置：https://github.com/xzdbadboy/surge-rules/blob/main/rules/custom/proxy/WebsiteProxy.list
-# 内容校验：sha256:929f364a8bbbc22e55aed2553f24acd639dc29bb91e04cfbe4d9996056d10793
+# 内容校验：sha256:87d11a14aa671ce58f1a4c9a435dc4c486a1b490fb77ca1b995e5a41aa94c481
 
 # > 今日热榜
 DOMAIN,tophub.today
+DOMAIN,rebang.today
 # > Qnap aliyun DDNS
 DOMAIN,tonnp.com
 # > Cloudflare 验证
