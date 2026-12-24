@@ -777,20 +777,20 @@
       ],
       "local_rule_count": 0,
       "mode": "mirror",
-      "rule_count": 152408,
+      "rule_count": 152122,
       "rule_types": {
         "DOMAIN": 1144,
-        "DOMAIN-SUFFIX": 151264
+        "DOMAIN-SUFFIX": 150978
       },
       "service": "mirror_reject_domains",
-      "sha256": "ae58e11fccef5836edd844464bdc83c56f5cf643bc8bc27d3d6c70436165f2d1",
+      "sha256": "98e4a59100fa86feec3074c0661bf8e5c2119b15624318dfe8210bb818153c69",
       "source_ids": [
         "upstream_reject_domains"
       ],
       "source_urls": [
         "https://ruleset.skk.moe/List/domainset/reject.conf"
       ],
-      "updated_at": "2026-12-24 06:52:45 +08:00"
+      "updated_at": "2026-12-24 21:46:25 +08:00"
     },
     "rules/services/Apple.list": {
       "evidence": [
@@ -1262,7 +1262,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/anthropic.list",
-      "raw_sha256": "31ef22b857da25cdfb4080bde74a485fed52eccc6fc14311193f811945938d78",
+      "raw_sha256": "30b6815eb5dfd7e6af11933a8612537a110a72cf5e0b281864ef73b88d93ee9d",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list"
     },
@@ -1270,7 +1270,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/github-copilot.list",
-      "raw_sha256": "434901dc2700b284d94cc16fa0217d4160f657aaaa9f0f98b4b3029547818fb9",
+      "raw_sha256": "1a3210d5ce218d0a738421339de4442b72d965d7dc610ccf988f14aab72cc673",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.list"
     },
@@ -1294,7 +1294,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/google-gemini.list",
-      "raw_sha256": "e444b89cc9b7db9a29d57d4efc8c81c1720178847ff5060edfe53c6e02958edf",
+      "raw_sha256": "eaf1ee894e230e05c8a4287a667364b8aba5c6985a84b754486ca73e6c7664cb",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list"
     },
@@ -1302,7 +1302,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/openai.list",
-      "raw_sha256": "7fe182c9abc1bdc1e6214ae92a2c333aedf8053ef73c2962504a2e4b36404066",
+      "raw_sha256": "6b1c73476cb00e9b972818cbb0d435bba623e0743f06066153a1e976d6c1444c",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list"
     },
@@ -1310,7 +1310,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/perplexity.list",
-      "raw_sha256": "f07ed9821d704b8a42efcf9f7965e1a1418a9c5a12f35dcbdfbe3d4925d69201",
+      "raw_sha256": "1392b65a82fc6db30c57c04408b4521dbe12f52fd537869b23e747e78c757972",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/perplexity.list"
     },
@@ -1326,7 +1326,7 @@
       "format": "geosite",
       "license_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE",
       "path": "geo/geosite/xai.list",
-      "raw_sha256": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444",
+      "raw_sha256": "a699e91a0433943e93573ea696856ab11c28b9785b62895f1ab48fc2b112ff13",
       "repository": "MetaCubeX/meta-rules-dat",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list"
     },
@@ -1463,7 +1463,7 @@
     "upstream_reject_domains": {
       "format": "domainset",
       "license_url": "https://github.com/SukkaW/Surge/blob/master/LICENSE",
-      "raw_sha256": "d8549b4183cb796f098973af6709261c3dbce1bdc7d7a21e08d2d21e5acc3c6a",
+      "raw_sha256": "203e8c453c72ad020289948fad61aa3d2ee8a51ded14ea647e29ea63576cf89a",
       "repository": "SukkaW/Surge",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
