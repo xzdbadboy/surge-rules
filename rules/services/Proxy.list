@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-25 13:54:46 +08:00
+# 更新时间：2026-12-26 13:47:40 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:c2bfcf687b636d8cad4aa14186d619e98b2432d94bdbe89e0d9b3a98fbccf356
+# 内容校验：sha256:7030eb619e62e2440f324257108982585e2ee600bdcb17da9b81dec7e3a04b9c
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -24825,6 +24825,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com
