@@ -1,7 +1,7 @@
 # 名称：Proxy
-# 更新时间：2026-12-31 14:11:42 +08:00
+# 更新时间：2027-01-01 14:46:01 +08:00
 # 上游：https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list
-# 内容校验：sha256:45954ef660185c30d9e9f8b1736b1b0780efc79e8f235f1265941d9f2a5ebaba
+# 内容校验：sha256:667caaef3afe044e339d27fa51065aeea5e095fb60139d3652aaca9f9d60ceb3
 
 # FORMAT: Surge RULE-SET
 # 说明：Normalized upstream mirror; assign policy in the main Surge profile. Preserve upstream service scope.
@@ -23108,6 +23108,7 @@ DOMAIN-SUFFIX,tsumino.com
 DOMAIN-SUFFIX,tsundora.com
 DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tt1069.com
 DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttl.com.tw
